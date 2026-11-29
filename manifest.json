@@ -7041,11 +7041,6 @@
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/Pooble-LCBetterSaves/LCBetterSaves.dll"
         },
         {
-            "path": "plugins/PopleZoo-BetterItemScan-3.0.2/BetterItemScan.dll",
-            "sha256": "918fb1058fcbcde914e4d745a95ca2a54e1fac91b80d3818909c8d0f56dcf071",
-            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/PopleZoo-BetterItemScan-3.0.2/BetterItemScan.dll"
-        },
-        {
             "path": "plugins/POTATOH-MoreCompanyCosmeticSorter/CosmeticsAutoSort.dll",
             "sha256": "282c4c8d41bb5680bf7283efc17557cfb475e075683966f84105c4c90106ef59",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/POTATOH-MoreCompanyCosmeticSorter/CosmeticsAutoSort.dll"
