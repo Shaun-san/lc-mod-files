@@ -682,7 +682,7 @@
         },
         {
             "path": "plugins/CompanyCompatibility/CompanyCompatibility.dll",
-            "sha256": "3f6180ad421ef932f24212b0c9e47c2a6e2aaa1ea09276174c38b6da764d73d4",
+            "sha256": "c38b2ed1bd0cee39d4a73393a1729ca8cb513df667d39b05a2ab5913d3dc5809",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/CompanyCompatibility/CompanyCompatibility.dll"
         },
         {
