@@ -446,11 +446,6 @@
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/Biodiversity/lang/ru.json"
         },
         {
-            "path": "plugins/BodyCamResolution/BodyCamResolution.dll",
-            "sha256": "023e7ae4045a066e0269ef69c518ef1342fe5ad6b1bfcddb50983dc190cbcaea",
-            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/BodyCamResolution/BodyCamResolution.dll"
-        },
-        {
             "path": "plugins/BoomBoxBattery/BoomboxBattery.dll",
             "sha256": "8484d0153592656e994c0127190534211d6f7a7b33e3398c248d44edee1d507d",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/BoomBoxBattery/BoomboxBattery.dll"
@@ -682,7 +677,7 @@
         },
         {
             "path": "plugins/CompanyCompatibility/CompanyCompatibility.dll",
-            "sha256": "c38b2ed1bd0cee39d4a73393a1729ca8cb513df667d39b05a2ab5913d3dc5809",
+            "sha256": "cb6b8c7d64052f708146d637f6b56040a6b257e85fe629f73dde1c0948b753a1",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/CompanyCompatibility/CompanyCompatibility.dll"
         },
         {
