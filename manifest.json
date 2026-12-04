@@ -677,7 +677,7 @@
         },
         {
             "path": "plugins/CompanyCompatibility/CompanyCompatibility.dll",
-            "sha256": "cb6b8c7d64052f708146d637f6b56040a6b257e85fe629f73dde1c0948b753a1",
+            "sha256": "71fe1aa61517a463de9dfc9381f9faee918ea82060b18a9bb99a2a937218c080",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/CompanyCompatibility/CompanyCompatibility.dll"
         },
         {
@@ -6247,7 +6247,7 @@
         },
         {
             "path": "plugins/GordionChess/ChessMod.dll",
-            "sha256": "56b58ddb1ab5e1ebb59d3320c3d21e6e7ce3dfe447284eec9dfb21143ba15b66",
+            "sha256": "650185b61d11103e88b47e7260a29f7c278e760038899edb9edc050742f1faad",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/GordionChess/ChessMod.dll"
         },
         {
@@ -6256,13 +6256,18 @@
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/Hardy-LCMaxSoundsFix/LCMaxSoundsFix.dll"
         },
         {
-            "path": "plugins/HDLethalCompanyPatch/HDLethalCompanyPatch.dll",
-            "sha256": "4da22401c8fb167f6ee1c4452a8c9d163e936bdc7d0657b9397ce7467bbfc43b",
-            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/HDLethalCompanyPatch/HDLethalCompanyPatch.dll"
+            "path": "plugins/HDLethalCompany/hdlethalcompany",
+            "sha256": "659412bf620ba9200ab9075cace3d34674e7f6f8c29c81c543dd1b509e92faca",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/HDLethalCompany/hdlethalcompany"
+        },
+        {
+            "path": "plugins/HDLethalCompany.dll",
+            "sha256": "0b36f2ce557fc222eaf18d2fcd3ce7e66414d163c4149c1e31f3f548ed038b2d",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/HDLethalCompany.dll"
         },
         {
             "path": "plugins/HdResolutionCompatibility/HdResolutionCompatibility.dll",
-            "sha256": "ade7d60978991a191237914c82e4042349b1ef5bf1651b81a8b2e69fa8d0865f",
+            "sha256": "9614ed007462f73f3a0d9b36f0e4312ee9cb21672220875a1d311b738d1c3d85",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/HdResolutionCompatibility/HdResolutionCompatibility.dll"
         },
         {
