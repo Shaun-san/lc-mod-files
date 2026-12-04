@@ -1,0 +1,12 @@
+{
+	"replacements": [
+		{
+			"matches": "UIAudio:ReachedQuotaSFX",
+			"sounds": [
+				{
+					"sound": "QuotaMet.ogg"
+				}
+			]
+		}
+	]
+}

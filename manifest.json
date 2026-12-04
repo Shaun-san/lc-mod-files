@@ -146,6 +146,31 @@
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/core/qwbarch-NAudioLame/NAudio.Lame.dll"
         },
         {
+            "path": "core/UniTask.Addressables.dll",
+            "sha256": "0674d5e8f458a934ef83d1641c561b14c0a108a0f65bcdf5a5ca3ef9fd1be43a",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/core/UniTask.Addressables.dll"
+        },
+        {
+            "path": "core/UniTask.dll",
+            "sha256": "9ee576801e3122c9d628d8d357f217833be93e0c408426ccbba3a24165f4b956",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/core/UniTask.dll"
+        },
+        {
+            "path": "core/UniTask.DOTween.dll",
+            "sha256": "dcd88283772f3ba7c61ca4d6cc6d09a4a2e6a7e2a88653a4b2b42ca92d63d4da",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/core/UniTask.DOTween.dll"
+        },
+        {
+            "path": "core/UniTask.Linq.dll",
+            "sha256": "20a6958af19e7c99a695a1b15723f4f31c255100668cfd844d8bdbc0d365f425",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/core/UniTask.Linq.dll"
+        },
+        {
+            "path": "core/UniTask.TextMeshPro.dll",
+            "sha256": "529c5f883321d44fef56b450fb5342c5be82f9035bb4663ff6c4f6db92420c9e",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/core/UniTask.TextMeshPro.dll"
+        },
+        {
             "path": "patchers/DiFFoZ-BepInEx_Faster_Load_AssetBundles_Patcher/BepInExFasterLoadAssetBundles/BepInExFasterLoadAssetBundles.dll",
             "sha256": "f0f039907f9b6c28703782f24926cad55e515b1b9882056fe95db86995f00929",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/patchers/DiFFoZ-BepInEx_Faster_Load_AssetBundles_Patcher/BepInExFasterLoadAssetBundles/BepInExFasterLoadAssetBundles.dll"
@@ -452,7 +477,7 @@
         },
         {
             "path": "plugins/BoomboxUI/BoomboxQueueUI.dll",
-            "sha256": "8f7e8863498506407bc247319fc1692a861c097bda8843b8ba06675aa11470a8",
+            "sha256": "6752c847e94d3f63b89cfb55eb2f722f58338929c2b34f6060ab5f7343b42348",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/BoomboxUI/BoomboxQueueUI.dll"
         },
         {
@@ -677,7 +702,7 @@
         },
         {
             "path": "plugins/CompanyCompatibility/CompanyCompatibility.dll",
-            "sha256": "71fe1aa61517a463de9dfc9381f9faee918ea82060b18a9bb99a2a937218c080",
+            "sha256": "c9f527e411224f5425f87f850bd05b56721cd36a38b5fa39116f1c9f7f93d13c",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/CompanyCompatibility/CompanyCompatibility.dll"
         },
         {
@@ -5966,6 +5991,26 @@
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/FlipMods-TooManyEmotes/TooManyEmotes.dll"
         },
         {
+            "path": "plugins/fnaf pms (comm).dll",
+            "sha256": "01cc16d4db08a8edba86a2a68e4180c97ee19aff3ca31f1d39e479442576a93e",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/fnaf%20pms%20%28comm%29.dll"
+        },
+        {
+            "path": "plugins/FNAF_Six_AM_Sound/replacers/QuotaMet.json",
+            "sha256": "34f4fba90ea9ae1247851222e9a30ecf9d1589148be90228a9930ad7384c287c",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/FNAF_Six_AM_Sound/replacers/QuotaMet.json"
+        },
+        {
+            "path": "plugins/FNAF_Six_AM_Sound/sound_pack.json",
+            "sha256": "1f47110a2e84fe98a2582fa39faec4fa836c84155fcca508b2931d61acce5ec2",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/FNAF_Six_AM_Sound/sound_pack.json"
+        },
+        {
+            "path": "plugins/FNAF_Six_AM_Sound/sounds/QuotaMet.ogg",
+            "sha256": "4b5d7db59e624c4b94455010a64a36b79f37b3e5ece5937cd17c873f5d88af25",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/FNAF_Six_AM_Sound/sounds/QuotaMet.ogg"
+        },
+        {
             "path": "plugins/FnafPowerOutage/FnafPowerOutage.dll",
             "sha256": "d3a74e4f72786b2f5742e90e8863cbe769264b507d1a9d15838f92c463c08b15",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/FnafPowerOutage/FnafPowerOutage.dll"
@@ -6247,7 +6292,7 @@
         },
         {
             "path": "plugins/GordionChess/ChessMod.dll",
-            "sha256": "650185b61d11103e88b47e7260a29f7c278e760038899edb9edc050742f1faad",
+            "sha256": "0fccce46274d2b52980929009296e01043e38baa9e5210652dec27a7b4b7fd61",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/GordionChess/ChessMod.dll"
         },
         {
@@ -6274,6 +6319,16 @@
             "path": "plugins/Hotkeys/NumberSlotHotkeys.dll",
             "sha256": "a5f95123d9a8762ff8e79959524176759744fa557cd5bc9860256ac81f8b07d8",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/Hotkeys/NumberSlotHotkeys.dll"
+        },
+        {
+            "path": "plugins/HustonTeam-Visible_Terminal_Mirror-1.5.0/preview.png",
+            "sha256": "3496690ecefab5b2a13a56898ccdfb12198395ac483ae9da838bcf016a5de6b2",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/HustonTeam-Visible_Terminal_Mirror-1.5.0/preview.png"
+        },
+        {
+            "path": "plugins/HustonTeam-Visible_Terminal_Mirror-1.5.0/TerminalTypingMirrorLocal.dll",
+            "sha256": "b362f62c99b6bee997b2e92af9ff9de4a218333ea9a783785177d3d76cadd61e",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/HustonTeam-Visible_Terminal_Mirror-1.5.0/TerminalTypingMirrorLocal.dll"
         },
         {
             "path": "plugins/IAmBatby-LethalLevelLoader/LethalLevelLoader.dll",
@@ -6499,6 +6554,11 @@
             "path": "plugins/loaforc-loaforcsSoundAPI_LethalCompany/loaforcsSoundAPI_LethalCompany/me.loaforc.soundapi.lethalcompany.dll",
             "sha256": "52b2167a9baaeee8d0cda05dc8eaf991cd266639c9a02035216c355dcbcebcd1",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/loaforc-loaforcsSoundAPI_LethalCompany/loaforcsSoundAPI_LethalCompany/me.loaforc.soundapi.lethalcompany.dll"
+        },
+        {
+            "path": "plugins/loaforcsSoundAPI/me.loaforc.soundapi.dll",
+            "sha256": "a4f6129907f46563664f56094d9841e36ede9680433f8fd8defb21c278bb887f",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/loaforcsSoundAPI/me.loaforc.soundapi.dll"
         },
         {
             "path": "plugins/LobbyOpen/OrbitLobbyAutoOpen.dll",
@@ -6744,6 +6804,11 @@
             "path": "plugins/MMHOOK/plugins/MMHOOK_com.willis.lc.lethalsettings.dll",
             "sha256": "d1e36795908fbae270829fedba14be58f499cd83a2c76f966ea3587607e35d15",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/MMHOOK/plugins/MMHOOK_com.willis.lc.lethalsettings.dll"
+        },
+        {
+            "path": "plugins/ModelReplacementAPI.dll",
+            "sha256": "0334ebac744b1cf84c53501516e3d1034cf7c39f328fd71861d6261b608fe844",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/ModelReplacementAPI.dll"
         },
         {
             "path": "plugins/mr_hat-NicheTweaks/dawnlibuiassets",
@@ -8594,6 +8659,41 @@
             "path": "plugins/x753-More_Suits/moresuits/Minion.png",
             "sha256": "72d8cf391c920797b55e175fdf2960774a5faf89f9e2d1ba3c660ee6701d5072",
             "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/Minion.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroBonnie.png",
+            "sha256": "4804b759fa1e33897092047c6d7ea1be08b92ec74139d705cd34a1a4474b8ede",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroBonnie.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroChica.png",
+            "sha256": "1f3d04b1efc4457c3aa17bbbc781384f7399c879e9abde755e1bd766f79ab734",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroChica.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroFoxy.png",
+            "sha256": "1b34b79f1ef688bc5d8919728843fa5b402960e8a3ff36970d16601aae67d92c",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroFoxy.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroFreddy.png",
+            "sha256": "f40e3cec722abae8cbbdc54f750f848c75d92941c824eb30edf4f034998b1795",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroFreddy.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroGoldenFreddy.png",
+            "sha256": "f2575d7bee4558b4ac218175e0548b4cd0f7f84d5fd001c0702175e8af57a5fd",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroGoldenFreddy.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroYellowRabbit.png",
+            "sha256": "1a0bc0241de5dfcecb773ad0d05684b439640ad77c851b1b886e71032ecbb98f",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroYellowRabbit.png"
+        },
+        {
+            "path": "plugins/x753-More_Suits/moresuits/RetroYellowRabbitMaskless.png",
+            "sha256": "1a0bc0241de5dfcecb773ad0d05684b439640ad77c851b1b886e71032ecbb98f",
+            "url": "https://raw.githubusercontent.com/Shaun-san/lc-mod-files/main/files/plugins/x753-More_Suits/moresuits/RetroYellowRabbitMaskless.png"
         },
         {
             "path": "plugins/x753-More_Suits/moresuits/Skeleton.png",
